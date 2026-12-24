@@ -1,0 +1,25 @@
+{
+  "name": "人文英语背书助手",
+  "short_name": "英语背书",
+  "description": "人文英语3 & 人文英语4 手机背题卡片工具（支持离线使用与错题本）",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F4EF",
+  "theme_color": "#F5F4EF",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
